@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #fafafa;
+  color: #333;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* HERO */
+
+.hero h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.label {
+  color: #666;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+/* QUOTE + CARD */
+
+.stats {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.quote {
+  flex: 1;
+  font-size: 22px;
+  color: #555;
+  border-left: 4px solid #3b82f6;
+  padding-left: 20px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card h4 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.card ul {
+  list-style: none;
+}
+
+.card ul li {
+  color: #2a63d4;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* CONTENT */
+
+.content {
+  margin-top: 60px;
+}
+
+.content h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  margin-bottom: 18px;
+  color: #555;
+}
+
+blockquote {
+  border-left: 4px solid #3b82f6;
+  padding-left: 20px;
+  font-style: italic;
+  color: #666;
+  margin: 20px 0;
+}
+
+/* TIMELINE */
+
+.timeline {
+  margin-top: 70px;
+}
+
+.timeline h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.timeline-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 60px 1fr;
+  gap: 20px;
+}
+
+.timeline-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.timeline-center::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: #3b82f6;
+}
+
+.timeline-point {
+  width: 14px;
+  height: 14px;
+  background: #3b82f6;
+  border-radius: 50%;
+  margin: 35px 0;
+  z-index: 1;
+}
+
+.timeline-item {
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.timeline-item h4 {
+  margin-bottom: 8px;
+}
+
+/* RESULT */
+
+.result-img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
